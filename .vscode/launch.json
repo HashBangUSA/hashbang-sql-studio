@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug Hash Bang SQL Studio (Windows)",
+      "cargo": {
+        "args": [
+          "build",
+          "--bin=hashbang-sql-studio",
+          "--package=hashbang-sql-studio"
+        ],
+        "filter": {
+          "name": "hashbang-sql-studio",
+          "kind": "bin"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "RUST_LOG": "info"
+      }
+    },
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Launch Release (Windows)",
+      "cargo": {
+        "args": [
+          "build",
+          "--release",
+          "--bin=hashbang-sql-studio",
+          "--package=hashbang-sql-studio"
+        ],
+        "filter": {
+          "name": "hashbang-sql-studio",
+          "kind": "bin"
+        }
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
